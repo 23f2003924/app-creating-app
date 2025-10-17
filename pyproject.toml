@@ -1,0 +1,13 @@
+[project]
+name = "project-1-app-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "flask>=3.1.2",
+    "groq>=0.32.0",
+    "openai>=2.3.0",
+    "pygithub>=2.8.1",
+    "requests>=2.32.5",
+]
